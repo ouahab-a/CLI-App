@@ -1,0 +1,27 @@
+# Composer
+/vendor/
+composer.lock
+
+# Environment & config
+.env
+.env.local
+*.env
+
+# Logs
+*.log
+import.log
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# PHP cache
+*.cache
+/var/
+
+# Database dumps
+*.sql
+*.sql.gz
+dump.sql.gz
